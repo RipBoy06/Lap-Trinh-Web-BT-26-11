@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <!-- Decorator cho Admin -->
+    <mapping path="/admin/*" decorator="/WEB-INF/views/decorators/admin.jsp"/>
+    <mapping path="/admin/**" decorator="/WEB-INF/views/decorators/admin.jsp"/>
+
+    <!-- Decorator mặc định cho Web -->
+    <mapping path="/*" decorator="/WEB-INF/views/decorators/web.jsp"/>
+
+    <!-- Loại trừ file tĩnh và ảnh -->
+    <mapping path="/image/*" exclude="true"/>
+    <mapping path="/image/**" exclude="true"/>
+    <mapping path="/static/*" exclude="true"/>
+    <mapping path="/static/**" exclude="true"/>
+</sitemesh>
